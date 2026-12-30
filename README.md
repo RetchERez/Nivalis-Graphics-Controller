@@ -6,6 +6,8 @@ In-game graphics menu for Nivalis Nights with less glow
 
 **[Download v1.2](https://github.com/RetchERez/Nivalis-Graphics-Controller/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/nivalisnights/mods/10) · [Legal notice](LEGAL.md)
 
+![Nivalis Graphics Controller](images/screenshot-1.jpg)
+
 You need your own copy of Nivalis Nights. The game is not included.
 
 ---
